@@ -94,16 +94,16 @@ window.PROJECTS = [
       { image: "assets/works/zettelkasten-archive-book/02.jpg", ratio: "16/9" },
       { image: "assets/works/zettelkasten-archive-book/03.jpg", ratio: "16/9" },
       { image: "assets/works/zettelkasten-archive-book/04.jpg", ratio: "16/9" },
-      { embed: "https://vimeo.com/1246991590", ratio: "16/9" },   // 05 그래픽모티프
+      { embed: "https://vimeo.com/1246993274", ratio: "16/9" },   // 05 그래픽모티프
       { image: "assets/works/zettelkasten-archive-book/06.jpg", ratio: "16/9" },
       { row: [{ image: "assets/works/zettelkasten-archive-book/07.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/08.jpg", ratio: "8/9" }] },
       { image: "assets/works/zettelkasten-archive-book/09.jpg", ratio: "16/9" },
       { row: [{ image: "assets/works/zettelkasten-archive-book/10.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/11.jpg", ratio: "8/9" }] },
       { embed: "https://vimeo.com/1246991589", ratio: "16/9" },   // 12 내지
       { row: [{ image: "assets/works/zettelkasten-archive-book/13.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/14.jpg", ratio: "8/9" }] },
-      { embed: "https://vimeo.com/1246991588", ratio: "16/9" },   // 15 그리드
+      { embed: "https://vimeo.com/1246993778", ratio: "16/9" },   // 15 그리드
       { image: "assets/works/zettelkasten-archive-book/16.jpg", ratio: "1920/2100" },
-      { embed: "https://vimeo.com/1246991587", ratio: "16/9" },   // 17 엔딩
+      { embed: "https://vimeo.com/1246994205", ratio: "16/9" },   // 17 엔딩
     ],
   },
   {
