@@ -93,7 +93,7 @@ window.PROJECTS = [
       { image: "assets/works/zettelkasten-archive-book/01.png", ratio: "16/9" },
       { image: "assets/works/zettelkasten-archive-book/02.jpg", ratio: "16/9" },
       { image: "assets/works/zettelkasten-archive-book/03.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/04.jpg", ratio: "16/9" },
+      { image: "assets/works/zettelkasten-archive-book/04.png", ratio: "16/9" },
       { embed: "https://vimeo.com/1246993274", ratio: "16/9" },   // 05 그래픽모티프
       { image: "assets/works/zettelkasten-archive-book/06.jpg", ratio: "16/9" },
       { row: [{ image: "assets/works/zettelkasten-archive-book/07.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/08.jpg", ratio: "8/9" }] },
