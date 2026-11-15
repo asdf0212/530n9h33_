@@ -7,7 +7,6 @@
 // ── 상세 페이지(work/?p=slug)용 필드 — 없으면 해당 부분만 생략됨 ──
 // hero:  첫 화면 꽉 찬 썸네일. 이미지, .mp4, 또는 비메오·유튜브 링크 (없으면 thumb 사용, 그것도 없으면 빈 화면)
 //        링크 영상이 16:9가 아니면 heroRatio: "9/16" 처럼 비율 지정
-// heroFallback: 링크 영상을 못 띄우는 공유용 아티팩트에서 대신 쓸 이미지·.mp4
 // heroMobile: 세로 화면(휴대폰)용 첫 화면 이미지 (1080×1920). 없으면 hero를 잘라서 사용
 // info:  오버뷰 표의 행들 [라벨, 값]  예) ["period", "2025.02 - 2025.05"]
 // en/kr: 오버뷰 설명 문단
@@ -79,7 +78,6 @@ window.PROJECTS = [
     tags: ["editorial"],
     thumb: "assets/works/zettelkasten-archive-book/thumb.jpg",
     hero: "https://vimeo.com/1246531042",   // 비메오: 자동 반복, 모바일도 화면 높이에 맞춰 꽉 채움
-    heroFallback: "assets/works/zettelkasten-archive-book/hero.mp4",   // 아티팩트용 (비메오가 막힘)
     summary:
       "This book archives formal elements found in everyday life using the Zettelkasten method, adopting its “vertical numbering” and “connection” as graphic motifs to document the collected images, the contexts of their discovery, and the insights drawn from them.",
     info: [
@@ -92,16 +90,20 @@ window.PROJECTS = [
     en: "This book archives formal elements found in everyday life using the Zettelkasten method, adopting its \"vertical numbering\" and \"connection\" as graphic motifs to document the collected images, the contexts of their discovery, and the insights drawn from them.",
     kr: "일상에서 수집한 조형 요소들을 제텔카스텐 메모 기법으로 스크랩하고, 그중 일부를 그래픽 디자인 레퍼런스로 활용하기 위해 선별하여 제작한 아카이브 북입니다. 제텔카스텐의 핵심인 버티컬 넘버링과 링크를 그래픽 모티프로 삼아 이미지와 발견 경위, 그리고 조형 요소에서 얻은 인사이트를 함께 기록했습니다.",
     board: [
-      { image: "assets/works/zettelkasten-archive-book/임시 01.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 02.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 03.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 03-1.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 04.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 05.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 06.jpg", ratio: "16/9" },
-      { row: [{ image: "assets/works/zettelkasten-archive-book/임시 07.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/임시 08.jpg", ratio: "8/9" }] },
-      { image: "assets/works/zettelkasten-archive-book/임시 09.jpg", ratio: "16/9" },
-      { image: "assets/works/zettelkasten-archive-book/임시 10.jpg", ratio: "16/9" },
+      { image: "assets/works/zettelkasten-archive-book/01.png", ratio: "16/9" },
+      { image: "assets/works/zettelkasten-archive-book/02.jpg", ratio: "16/9" },
+      { image: "assets/works/zettelkasten-archive-book/03.jpg", ratio: "16/9" },
+      { image: "assets/works/zettelkasten-archive-book/04.jpg", ratio: "16/9" },
+      { embed: "https://vimeo.com/1246991590", ratio: "16/9" },   // 05 그래픽모티프
+      { image: "assets/works/zettelkasten-archive-book/06.jpg", ratio: "16/9" },
+      { row: [{ image: "assets/works/zettelkasten-archive-book/07.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/08.jpg", ratio: "8/9" }] },
+      { image: "assets/works/zettelkasten-archive-book/09.jpg", ratio: "16/9" },
+      { row: [{ image: "assets/works/zettelkasten-archive-book/10.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/11.jpg", ratio: "8/9" }] },
+      { embed: "https://vimeo.com/1246991589", ratio: "16/9" },   // 12 내지
+      { row: [{ image: "assets/works/zettelkasten-archive-book/13.jpg", ratio: "8/9" }, { image: "assets/works/zettelkasten-archive-book/14.jpg", ratio: "8/9" }] },
+      { embed: "https://vimeo.com/1246991588", ratio: "16/9" },   // 15 그리드
+      { image: "assets/works/zettelkasten-archive-book/16.jpg", ratio: "1920/2100" },
+      { embed: "https://vimeo.com/1246991587", ratio: "16/9" },   // 17 엔딩
     ],
   },
   {

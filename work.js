@@ -83,8 +83,6 @@
   // heroMobile(세로 이미지)이 있으면 세로 화면(휴대폰 등)에서는 그걸 보여줌
   var PORTRAIT = "(orientation: portrait)";
   var heroPath = project.hero || project.thumb;
-  // 공유용 아티팩트는 외부 영상(비메오 등)을 못 띄워서, 대신 쓸 파일이 있으면 그걸로
-  if (HASH_ROUTES && project.heroFallback && isEmbed(heroPath)) heroPath = project.heroFallback;
   if (heroPath && isEmbed(heroPath)) {
     // 비메오·유튜브 링크: 재생 버튼 없이 자동 반복, 화면을 꽉 채우도록 영상 비율대로 넘치게 키움 (work.css)
     var embedBox = document.getElementById("work-hero");

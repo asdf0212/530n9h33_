@@ -1,3 +1,5 @@
 .DS_Store
-dist/
 assets/works/_originals/
+
+# 영상은 비메오로 올림: 원본 mp4는 깃허브에 안 올라가게
+assets/works/**/*.mp4
