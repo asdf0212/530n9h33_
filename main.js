@@ -1,5 +1,19 @@
 (function () {
-  var projects = window.PROJECTS || [];
+  // hidden: true 인 작업은 목록에서 숨김 (상세 페이지 주소로는 계속 열림)
+  // 최신순 정렬: info의 period 끝 날짜 기준 (진행 중 "FEB 2026 –" 은 가장 최신), 같으면 projects.js 순서 유지
+  var MONTHS = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC";
+  function periodEnd(p) {
+    var row = (p.info || []).filter(function (r) { return r[0] === "period"; })[0];
+    if (!row) return (p.year || 0) * 100;
+    if (/[–-]\s*$/.test(row[1])) return 999999;   // 진행 중
+    var m = row[1].match(/([A-Z]{3})\s+(\d{4})\s*$/);
+    return m ? +m[2] * 100 + (MONTHS.indexOf(m[1]) / 4 + 1) : (p.year || 0) * 100;
+  }
+  var projects = (window.PROJECTS || [])
+    .filter(function (p) { return !p.hidden; })
+    .map(function (p, i) { return { p: p, i: i, k: periodEnd(p) }; })
+    .sort(function (a, b) { return b.k - a.k || a.i - b.i; })
+    .map(function (x) { return x.p; });
   var categories = window.CATEGORIES || ["all"];
   var filterEl = document.getElementById("filter");
   var worksEl = document.getElementById("works");

@@ -168,6 +168,14 @@
     if (item.row) {
       var r = el("div", "board-row");
       r.style.setProperty("--n", Math.min(item.row.length, 2));   // 최대 2단
+      if (item.row.length > 2) {
+        // 3개 이상: 비율이 달라도 높이가 같도록 각 칸 폭을 비율대로 나눔, 휴대폰에서도 한 줄 유지
+        r.classList.add("board-row--fit");
+        r.style.gridTemplateColumns = item.row.map(function (c) {
+          var q = (c.ratio || "16/9").split("/");
+          return (q[0] / (q[1] || 1)) + "fr";
+        }).join(" ");
+      }
       item.row.forEach(function (child) { r.appendChild(block(child)); });
       board.appendChild(r);
     } else {

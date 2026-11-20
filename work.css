@@ -136,6 +136,6 @@ body.work > .footer {
 /* ---------- Responsive ---------- */
 @media (max-width: 767px) {
   .work-overview { grid-template-columns: 1fr; gap: 24px; }
-  .board-row { grid-template-columns: 1fr; }
+  .board-row:not(.board-row--fit) { grid-template-columns: 1fr; }
   .work-board { padding-top: 32px; }
 }

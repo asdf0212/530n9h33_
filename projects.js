@@ -2,6 +2,7 @@
 // tags: graphic / identity / editorial / digital / exhibition 중 여러 개 가능
 // thumb: 썸네일 이미지 경로 (없으면 빈 박스로 표시)
 // year: 모르면 null → 연도 배지 생략
+// hidden: true 면 목록에서 숨김. 목록은 info의 period 끝 날짜 기준 최신순으로 자동 정렬
 // title: \n 자리에서 카드 제목 줄바꿈
 //
 // ── 상세 페이지(work/?p=slug)용 필드 — 없으면 해당 부분만 생략됨 ──
@@ -14,7 +15,7 @@
 //   { image: "경로", ratio: "16/9" }        풀폭 이미지 (ratio는 파일 없을 때 자리 비율)
 //   { video: "경로.mp4" }                    자동재생 루프 영상
 //   { embed: "https://youtu.be/..." }        유튜브·비메오 (16:9)
-//   { row: [ {image…}, {video…} ] }          한 줄에 2개 나란히
+//   { row: [ {image…}, {video…} ] }          한 줄에 2개 나란히 (3개면 비율대로 폭을 나눠 높이를 맞춤)
 //   { text: "문단" }                          짧은 설명
 window.PROJECTS = [
   {
@@ -22,7 +23,9 @@ window.PROJECTS = [
     title: "GYEONGCHUN LINE FOREST PARK",
     year: 2025,
     tags: ["identity"],
-    thumb: "",
+    thumb: "assets/works/gyeongchun-line-forest-park/thumb.jpg",
+    hero: "assets/works/gyeongchun-line-forest-park/hero.jpg",
+    heroMobile: "assets/works/gyeongchun-line-forest-park/hero-m.jpg",
     summary:
       "A brand identity proposal for a former railway reborn as a forest trail, built around its linear spatial structure and the accumulated experience of passing through it. The system unifies three previously disconnected sections — Hagye, Gongneung, and Hwarang — through a modular polygon symbol, derivative pictograms, and zone-specific signage.",
     info: [
@@ -34,13 +37,42 @@ window.PROJECTS = [
     ],
     en: "A local branding project centered on the \"linear spatiality\" of GYEONGCHUN LINE FOREST PARK, a former railway reborn as a forest trail. After identifying that public awareness skewed heavily toward one section, I proposed an identity unifying its three disconnected sections — Hagye, Gongneung, and Hwarang — into a single continuous journey. Using lettering and polygon modules that echo the rail's linear structure as motifs, I built an expandable symbol and signage system with a distinct color system for each section.",
     kr: "폐철도에서 숲길로 변모한 경춘선숲길의 '선형적 공간성'에 주목한 로컬 브랜딩입니다. 특정 구간에만 인지가 편중된 문제를 발견하고, 단절된 세 구간(하계·공릉·화랑)을 하나의 여정으로 통합하는 아이덴티티를 제안했습니다. 폐철길의 선형 구조를 반영한 레터링과 폴리곤 모듈을 모티프로, 확장 가능한 심볼·사이니지 체계와 구간별 색상 시스템을 구축했습니다.",
+    board: [
+      { embed: "https://vimeo.com/1141189424", ratio: "16/9" },   // 썸네일
+      { image: "assets/works/gyeongchun-line-forest-park/01.jpg", ratio: "2880/4382" },
+      { embed: "https://vimeo.com/1145549104", ratio: "1440/404" },   // 컴포지션 1
+      { image: "assets/works/gyeongchun-line-forest-park/02.png", ratio: "2880/576" },
+      { embed: "https://vimeo.com/1141190713", ratio: "16/9" },   // 그리드시스템
+      { image: "assets/works/gyeongchun-line-forest-park/03.png", ratio: "2880/1172" },
+      { embed: "https://vimeo.com/1141195801", ratio: "1440/990" },   // 로고
+      { image: "assets/works/gyeongchun-line-forest-park/04.png", ratio: "1440/630" },
+      { image: "assets/works/gyeongchun-line-forest-park/05.png", ratio: "2880/3828" },
+      { embed: "https://vimeo.com/1141190762", ratio: "16/9" },   // 사이니지픽토그램
+      { image: "assets/works/gyeongchun-line-forest-park/06.png", ratio: "2881/2791" },
+      { embed: "https://vimeo.com/1141190795", ratio: "3/1" },   // 컬러시스템
+      { image: "assets/works/gyeongchun-line-forest-park/07.jpg", ratio: "2880/6242" },
+      { embed: "https://vimeo.com/1145458444", ratio: "16/9" },   // 포스터 레이아웃 적용
+      { image: "assets/works/gyeongchun-line-forest-park/08.png", ratio: "2880/1726" },
+      { image: "assets/works/gyeongchun-line-forest-park/09.jpg", ratio: "2880/2696" },
+      { embed: "https://vimeo.com/1145553558", ratio: "16/9" },   // 식물팻말
+      { image: "assets/works/gyeongchun-line-forest-park/10.jpg", ratio: "2160/5445" },
+      { image: "assets/works/gyeongchun-line-forest-park/11.jpg", ratio: "2880/1825" },
+      { image: "assets/works/gyeongchun-line-forest-park/12.jpg", ratio: "2880/3908" },
+      { embed: "https://vimeo.com/1145628570", ratio: "1920/710" },   // 인스타(정기간행+고정게시물)
+      { image: "assets/works/gyeongchun-line-forest-park/13.png", ratio: "2880/480" },
+      { embed: "https://vimeo.com/1145628545", ratio: "1920/710" },   // 인스타(공지+비정기게시물)
+      { image: "assets/works/gyeongchun-line-forest-park/14.png", ratio: "2880/480" },
+      { image: "assets/works/gyeongchun-line-forest-park/15.jpg", ratio: "2880/5206" },
+    ],
   },
   {
     slug: "line4thon",
     title: "2025 LINE4THON",
     year: 2025,
     tags: ["identity"],
-    thumb: "",
+    thumb: "assets/works/line4thon/thumb.jpg",
+    hero: "assets/works/line4thon/hero.jpg",
+    heroMobile: "assets/works/line4thon/hero-m.jpg",
     summary:
       "Key visual direction for LINE4THON, Likelion’s 13th intercollegiate hackathon, translating the Seoul subway Line 4 map into a pixel-based modular graphic system that non-designer teammates could easily combine and extend across logos, goods, and signage.",
     info: [
@@ -52,6 +84,13 @@ window.PROJECTS = [
     ],
     en: "As key visual director for LINE4THON, a university-consortium hackathon hosted by Likelion, I oversaw visual consistency across the entire on- and offline experience. To streamline collaboration with non-design teammates, I used an intuitive grid-based \"pixel graphic\" as the core motif, building a modular system — from the logo to merchandise and banners — that anyone on the team could combine and extend on their own.",
     kr: "멋쟁이사자처럼 대학 연합 해커톤 4호선톤의 키 비주얼 디렉팅을 맡아 온·오프라인 경험 전반의 일관성을 총괄했습니다. 비전공자 팀원들과의 협업 효율을 위해 직관적인 그리드 시스템의 '픽셀 기반 그래픽'을 핵심 모티프로, 로고부터 굿즈·배너까지 누구나 조합하고 확장할 수 있는 모듈형 시스템을 구축했습니다.",
+    board: [
+      { image: "assets/works/line4thon/01.jpg", ratio: "16/9" },
+      { row: [{ image: "assets/works/line4thon/02.png", ratio: "8/9" }, { image: "assets/works/line4thon/03.png", ratio: "8/9" }] },
+      { row: [{ image: "assets/works/line4thon/04.jpg", ratio: "8/9" }, { image: "assets/works/line4thon/05.jpg", ratio: "8/9" }] },
+      { row: [{ image: "assets/works/line4thon/06.png", ratio: "8/9" }, { image: "assets/works/line4thon/07.png", ratio: "8/9" }] },
+      { row: [{ image: "assets/works/line4thon/08.png", ratio: "8/9" }, { image: "assets/works/line4thon/09.png", ratio: "8/9" }] },
+    ],
   },
   {
     slug: "exit6-general-store",
@@ -111,7 +150,9 @@ window.PROJECTS = [
     title: "THE LAYERED PORTRAIT:\nCOEXISTING FACES OF EULJIRO",
     year: 2025,
     tags: ["editorial"],
-    thumb: "",
+    thumb: "assets/works/layered-portrait/thumb.png",
+    hero: "assets/works/layered-portrait/hero.png",
+    heroMobile: "assets/works/layered-portrait/hero-m.png",
     summary:
       "An editorial book weaving together interviews with those who lived through Euljiro’s gentrification by day and those who newly inhabit it by night, using a black-and-white color reversal between chapters to visualize two contrasting lives coexisting within one city.",
     info: [
@@ -123,9 +164,21 @@ window.PROJECTS = [
     ],
     en: "THE LAYERED PORTRAIT: COEXISTING FACES OF EULJIRO is a book design project weaving together interviews that capture the daytime lives of those who endured Euljiro's gentrification and the nighttime lives of those now reshaping the neighborhood. Rather than framing these two contrasting times as opposites, the project reads them through a lens of coexistence, giving visual form to the layered, three-dimensional facets of a city where different ways of living overlap. A layout built from a deconstructed map of Euljiro and film photography reveals how day and night, industrial sites and neon signs, white and black — binaries usually read as opposites — in fact always coexist within one city, forming a humanistic portrait of Euljiro's most human expressions today.",
     kr: "이중초상(異重肖像): 을지로의 겹쳐진 얼굴은 젠트리피케이션 속에서 을지로를 살아낸 사람들의 낮과 이곳을 새롭게 살아가는 사람들의 밤을 인터뷰로 엮어낸 북 디자인 프로젝트입니다. 상반된 두 시간을 대립이 아닌 '공존'의 시선으로 바라보며, 서로 다른 삶의 방식이 겹쳐진 도시의 입체적인 단면들을 포착해 시각적 서사로 구현했습니다. 을지로의 지도를 해체한 그래픽과 필름 사진으로 구성된 레이아웃은 낮과 밤, 산업현장과 네온사인, 백과 흑이라는 이분법적 요소들이 실제로는 한 도시 안에서 항상 겹쳐 존재한다는 것을 드러냅니다.",
+    board: [
+      { image: "assets/works/layered-portrait/01.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/02.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/03.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/04.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/05.png", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/06.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/07.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/08.jpg", ratio: "16/9" },
+      { image: "assets/works/layered-portrait/09.png", ratio: "16/9" },
+    ],
   },
   {
     slug: "deflare",
+    hidden: true,   // 목록에서 숨김
     title: "DEFLARE",
     year: 2025,
     tags: ["digital"],
@@ -173,6 +226,7 @@ window.PROJECTS = [
   },
   {
     slug: "dot-line-type-and-symbol",
+    hidden: true,   // 목록에서 숨김
     title: "DOT LINE TYPE AND SYMBOL",
     year: 2025,
     tags: ["digital"],
@@ -194,10 +248,11 @@ window.PROJECTS = [
     title: "THE MANDALIC WEB",
     year: 2025,
     tags: ["exhibition"],
-    thumb: "",
+    thumb: "assets/works/lg-mandalic-web/thumb.jpg",
     summary:
       "THE MANDALIC WEB visualizes the value of “connection” at the heart of LG Electronics’ webOS platform, shaping the links between people, generations, and experiences into a mandala-like web that radiates outward and converges to a single point. The project spans two media: a looping motion graphic of this radiating, converging web, and a participatory installation where visitors attach handwritten notes of their own experiences directly onto the web-shaped structure.",
-    hero: "",
+    hero: "assets/works/lg-mandalic-web/hero.jpg",
+    heroMobile: "assets/works/lg-mandalic-web/hero-m.jpg",
     info: [
       ["period", "FEB 2025 – MAY 2025"],
       ["team", "solo"],
@@ -209,11 +264,14 @@ window.PROJECTS = [
     kr: "THE MANDALIC WEB은 LG전자 WEB OS의 비전인 ‘경험의 연결’의 핵심가치를 표현한 미디어아트 프로젝트입니다. 확산-수렴의 모티프를 만다라와 거미줄의 형상으로 엮어 반복되는 루프 애니메이션 모션그래픽과 설치 작품으로 표현하였으며, 모션그래픽 영상으로는 확산과 수렴의 시각화를, 설치 작품에는 방문객이 직접 메모지를 걸며 ‘경험의 연결’ 그 자체를 체감을 의도하였습니다.",
     // 실제 파일이 들어오기 전까지 자리만 잡아둔 샘플 보드
     board: [
-      {"image": "", "ratio": "16/9"},
-      {"row": [{"image": "", "ratio": "4/5"}, {"image": "", "ratio": "4/5"}]},
-      {"video": "", "ratio": "16/9"},
-      {"row": [{"image": "", "ratio": "1/1"}, {"video": "", "ratio": "1/1"}]},
-      {"image": "", "ratio": "3/2"},
+      { row: [{ embed: "https://vimeo.com/1248636868", ratio: "9/16" }, { embed: "https://vimeo.com/1248636869", ratio: "16/9" }, { embed: "https://vimeo.com/1248636867", ratio: "9/16" }] },   // 0-1 스탠바이미(좌) · 0-2 올레드 evo · 0-3 스탠바이미(우)
+      { row: [{ image: "assets/works/lg-mandalic-web/02.jpg", ratio: "8/9" }, { image: "assets/works/lg-mandalic-web/03.jpg", ratio: "8/9" }] },
+      { embed: "https://vimeo.com/1248637938", ratio: "16/9" },   // IMG_6164
+      { embed: "https://vimeo.com/1248636581", ratio: "16/9" },   // IMG_6165
+      { row: [{ image: "assets/works/lg-mandalic-web/05.jpg", ratio: "8/9" }, { image: "assets/works/lg-mandalic-web/06.jpg", ratio: "8/9" }] },
+      { row: [{ image: "assets/works/lg-mandalic-web/07.jpg", ratio: "8/9" }, { image: "assets/works/lg-mandalic-web/08.jpg", ratio: "8/9" }] },
+      { image: "assets/works/lg-mandalic-web/09.png", ratio: "16/9" },
+      { image: "assets/works/lg-mandalic-web/10.png", ratio: "16/9" },
     ],
   },
 ];
