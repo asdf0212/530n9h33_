@@ -36,7 +36,7 @@ window.PROJECTS = [
       ["application", "Mobile Web App"],
     ],
     en: "ALLSET is a service that addresses the problems caused by the information gap between owners and employees in small retail and wholesale stores. With a UX that naturally follows everyday habits — such as where stock gets put away — it proposes a three-step MVP for running the store more efficiently: manage the store, find locations, and share updates.",
-    kr: "올셋은 소규모 도소매 매장에서 사업주와 피고용자 간의 정보 불균형으로 인해 발생하는 문제점에 주목한 서비스입니다. 재고의 위치 등, 평소 행동을 자연스럽게 따라가는 UX 설계로, 매장 관리를 효율적으로 할 수 있도록 매장 관리 - 위치 찾기 - 소식 알리기 세 단계의 MVP 기능을 제시하였습니다.",
+    kr: "올셋은 소규모 도소매 매장에서 사업주와 직원 사이의 정보 불균형으로 생기는 문제에 주목한 서비스입니다. 재고를 어디에 두었는지처럼 평소의 행동을 자연스럽게 따라가는 UX를 설계하고, 매장을 효율적으로 관리할 수 있도록 '매장 관리 – 위치 찾기 – 소식 알리기' 세 단계의 MVP 기능을 제시했습니다.",
     board: [
       { image: "assets/works/allset/01.png", ratio: "16/9" },
       { image: "assets/works/allset/02.png", ratio: "16/9" },
