@@ -19,6 +19,49 @@
 //   { text: "문단" }                          짧은 설명
 window.PROJECTS = [
   {
+    slug: "allset",
+    title: "ALLSET",
+    year: 2026,
+    tags: ["digital"],
+    thumb: "assets/works/allset/thumb.jpg",
+    hero: "assets/works/allset/hero.jpg",
+    heroMobile: "assets/works/allset/hero-m.jpg",
+    summary:
+      "A store management service for small retail shops that tackles the information gap between owners and staff, proposing a three-step MVP — manage the store, find locations, share updates — built around everyday habits.",
+    info: [
+      ["period", "OCT 2026 – DEC 2026"],
+      ["team", "SOLO"],
+      ["contribution", "UX Research 100% / UXUI Design 100%"],
+      ["field", "Digital"],
+      ["application", "Mobile Web App"],
+    ],
+    en: "ALLSET is a service that addresses the problems caused by the information gap between owners and employees in small retail and wholesale stores. With a UX that naturally follows everyday habits — such as where stock gets put away — it proposes a three-step MVP for running the store more efficiently: manage the store, find locations, and share updates.",
+    kr: "올셋은 소규모 도소매 매장에서 사업주와 피고용자 간의 정보 불균형으로 인해 발생하는 문제점에 주목한 서비스입니다. 재고의 위치 등, 평소 행동을 자연스럽게 따라가는 UX 설계로, 매장 관리를 효율적으로 할 수 있도록 매장 관리 - 위치 찾기 - 소식 알리기 세 단계의 MVP 기능을 제시하였습니다.",
+    board: [
+      { image: "assets/works/allset/01.png", ratio: "16/9" },
+      { image: "assets/works/allset/02.png", ratio: "16/9" },
+      { image: "assets/works/allset/03.png", ratio: "16/9" },
+      { image: "assets/works/allset/04.png", ratio: "16/9" },
+      { image: "assets/works/allset/05.png", ratio: "16/9" },
+      { image: "assets/works/allset/06.png", ratio: "16/9" },
+      { image: "assets/works/allset/07.png", ratio: "16/9" },
+      { image: "assets/works/allset/08.png", ratio: "16/9" },
+      { image: "assets/works/allset/09.png", ratio: "16/9" },
+      { image: "assets/works/allset/10.png", ratio: "16/9" },
+      { image: "assets/works/allset/11.png", ratio: "16/9" },
+      { image: "assets/works/allset/12.png", ratio: "16/9" },
+      { image: "assets/works/allset/13.png", ratio: "16/9" },
+      { image: "assets/works/allset/14.png", ratio: "16/9" },
+      { image: "assets/works/allset/15.png", ratio: "16/9" },
+      { image: "assets/works/allset/16.png", ratio: "16/9" },
+      { image: "assets/works/allset/17.png", ratio: "16/9" },
+      { image: "assets/works/allset/18.png", ratio: "16/9" },
+      { image: "assets/works/allset/19.png", ratio: "16/9" },
+      { image: "assets/works/allset/20.png", ratio: "16/9" },
+      { image: "assets/works/allset/21.png", ratio: "16/9" },
+    ],
+  },
+  {
     slug: "gyeongchun-line-forest-park",
     title: "GYEONGCHUN LINE FOREST PARK",
     year: 2025,
@@ -206,7 +249,7 @@ window.PROJECTS = [
     summary:
       "A local commercial district analysis service for first-time founders that layers qualitative, everyday-life context — drawn from SNS, blogs, and delivery app data — onto conventional numbers-driven analysis. Starting from on-the-ground context uncovered through interviews with merchants and aspiring founders, the service translates complex data into an intuitively readable report.",
     info: [
-      ["period", "SEP 2025 – DEC 2025"],
+      ["period", "AUG 2025"],
       ["team", "Team of 3"],
       ["contribution", "Research 33% / Design 60%"],
       ["field", "Digital"],
